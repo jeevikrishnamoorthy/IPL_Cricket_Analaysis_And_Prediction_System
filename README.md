@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IPL Cricket Analysis and Prediction
 
 This beginner data science project explores IPL team and player performance from 2008 to 2026. It asks whether recent results help predict the next winner.
@@ -81,3 +82,7 @@ The result is close to random guessing. Recent form alone gives little guidance.
 
 
 Data credit goes to [Cricsheet](https://cricsheet.org/) under the [Open Data Commons Attribution License 1.0](https://opendatacommons.org/licenses/by/1-0/). The original license is included in data/ipl.zip.
+=======
+# IPL_Cricket_Analaysis_And_Prediction_System
+IPL_Cricket_Analaysis_And_Prediction_System
+>>>>>>> 49b97a53f45b0cddb6570a82a69fb666e9d633cc
